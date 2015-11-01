@@ -11,4 +11,4 @@ Create an information system allowing sportsmen to sign up for a sporting event.
 Jaroslav Dufek (374610), Vladimír Eliáš (410422), Jan Bouška (409846), Lukáš Gryc (448248)
 
 # UML diagrams
-Link to page
+[Wiki page for UML](https://github.com/n3xtgen/SportingEventsManager/wiki/UML-diagrams)
